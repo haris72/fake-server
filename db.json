@@ -1,5 +1,12 @@
 {
-  "users": [],
+  "users": [
+    {
+      "email": "haris@haris.com",
+      "password": "$2a$10$/TN/z46mINZBT/0Xms4npet7u0o4d0/ApPXYbheZ8RCoP6WQB89f6",
+      "username": "haris72",
+      "id": 1
+    }
+  ],
   "private-content": {
     "title": "Het geheim achter een goed cijfer",
     "content": "Hoge cijfers halen doe je niet door goed je best te doen of hard te studeren. Een hoog cijfer haal je natuurlijk alleen door erachter te komen wie jouw eindopdracht nakijkt, en diegene erg veel chocolaatjes en bloemen te sturen."
